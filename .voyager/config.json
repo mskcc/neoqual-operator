@@ -1,0 +1,24 @@
+{
+    "pipeline": {
+        "nfcore_template": true,
+        "pipeline_id": "3101f690-03ae-11f2-9b11-aef01fcfabe7",
+        "pipeline_name": "NeoQual",
+        "pipeline_link": "https://github.com/mskcc/NeoQual-nf.git",
+        "pipeline_version": "dev",
+        "pipeline_entrypoint": "main.nf",
+        "pipeline_format": 1,
+        "nfcore": null
+    },
+    "operator": {
+        "volumes": {},
+        "operator_id": null,
+        "operator_name": "",
+        "operator_version": "",
+        "class_name": "NeoQual",
+        "package_name": "neo_qual",
+        "args": [],
+        "environment": {},
+        "image_id": null,
+        "image_tag": null
+    }
+}
