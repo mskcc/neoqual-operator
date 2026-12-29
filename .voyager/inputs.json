@@ -1,0 +1,191 @@
+[
+    {
+        "id": "input",
+        "schema": {
+            "items": {
+                "fields": [
+                    {
+                        "id": "sample",
+                        "type": null
+                    },
+                    {
+                        "id": "maf",
+                        "type": "file-path"
+                    },
+                    {
+                        "id": "facets_hisens_cncf",
+                        "type": "file-path"
+                    },
+                    {
+                        "id": "hla_file",
+                        "type": "file-path"
+                    }
+                ]
+            }
+        },
+        "template": "sample,maf,facets_hisens_cncf,hla_file\n{{#input}}\n{{sample}},{{maf}},{{facets_hisens_cncf}},{{hla_file}}\n{{/input}}",
+        "extension": ".csv"
+    },
+    {
+        "id": "outdir",
+        "schema": {
+            "type": "directory-path"
+        }
+    },
+    {
+        "id": "email",
+        "schema": {
+            "type": null
+        }
+    },
+    {
+        "id": "multiqc_title",
+        "schema": {
+            "type": null
+        }
+    },
+    {
+        "id": "kd_cutoff",
+        "schema": {
+            "type": null
+        }
+    },
+    {
+        "id": "netmhc3",
+        "schema": {
+            "type": null
+        }
+    },
+    {
+        "id": "compute_fitness_a",
+        "schema": {
+            "type": null
+        }
+    },
+    {
+        "id": "compute_fitness_k",
+        "schema": {
+            "type": null
+        }
+    },
+    {
+        "id": "compute_fitness_w",
+        "schema": {
+            "type": null
+        }
+    },
+    {
+        "id": "kd_cutoff_fitness",
+        "schema": {
+            "type": null
+        }
+    },
+    {
+        "id": "run_phylowgs",
+        "schema": {
+            "type": null
+        }
+    },
+    {
+        "id": "phylo_burnin_samples",
+        "schema": {
+            "type": null
+        }
+    },
+    {
+        "id": "phylo_mcmc_samples",
+        "schema": {
+            "type": null
+        }
+    },
+    {
+        "id": "phylo_num_chains",
+        "schema": {
+            "type": null
+        }
+    },
+    {
+        "id": "mutalyzer_cache_dir",
+        "schema": {
+            "type": null
+        }
+    },
+    {
+        "id": "pyensembl_cache_dir",
+        "schema": {
+            "type": null
+        }
+    },
+    {
+        "id": "genome",
+        "schema": {
+            "type": null
+        }
+    },
+    {
+        "id": "fasta",
+        "schema": {
+            "type": "file-path"
+        }
+    },
+    {
+        "id": "reference_fasta",
+        "schema": {
+            "type": null
+        }
+    },
+    {
+        "id": "reference_gff3",
+        "schema": {
+            "type": null
+        }
+    },
+    {
+        "id": "iedbfasta",
+        "schema": {
+            "type": null
+        }
+    },
+    {
+        "id": "cds",
+        "schema": {
+            "type": null
+        }
+    },
+    {
+        "id": "cdna",
+        "schema": {
+            "type": null
+        }
+    },
+    {
+        "id": "gtf",
+        "schema": {
+            "type": null
+        }
+    },
+    {
+        "id": "multiqc_methods_description",
+        "schema": {
+            "type": null
+        }
+    },
+    {
+        "id": "help",
+        "schema": {
+            "type": null
+        }
+    },
+    {
+        "id": "help_full",
+        "schema": {
+            "type": null
+        }
+    },
+    {
+        "id": "show_hidden",
+        "schema": {
+            "type": null
+        }
+    }
+]

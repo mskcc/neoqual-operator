@@ -1,0 +1,11 @@
+[
+    {
+        "id": "outputs",
+        "schema": {
+            "type": {
+                "items": "File",
+                "type": "array"
+            }
+        }
+    }
+]
